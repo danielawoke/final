@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+
+<head>	
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+	<meta charset="utf-8" />
+</head>
+
+<body>
+	<h1>this page keeps track of number of times this button has been pressed</h1>
+	<form method="POST" action="/">
+		<button>Add</button>
+		<input placeholder="add message" name="message"> 
+	</form>
+	<hr>
+	<h3> NYC weather: <%- weahter %></h3>
+	<h3>clicks: <%- count %> </h3>
+
+	<table border="1px">
+		<div> <%- Clicks %> </div>
+	</table>
+</body>
+
+</html>
